@@ -10,7 +10,7 @@
         "lat": 38.727881642324164,
         "lng": -9.140900099907554
       },
-      "id": 73930385
+      "id": "73930385"
     },
     {
       "cityName": "Madrid",
@@ -22,7 +22,7 @@
         "lat": 40.46635901755316,
         "lng": -3.7133789062500004
       },
-      "id": 17806751
+      "id": "17806751"
     },
     {
       "cityName": "Berlin",
@@ -34,31 +34,56 @@
         "lat": 52.53586782505711,
         "lng": 13.376933665713324
       },
-      "id": 98443197
+      "id": "98443197"
     },
     {
-      "cityName": "Farco",
-      "country": "Portugal",
-      "emoji": "🇵🇹",
-      "date": "2027-10-31T15:59:59.138Z",
-      "notes": "My favorite city so far!",
-      "position": {
-        "lat": 38.727881642324164,
-        "lng": -9.140900099907554
-      },
-      "id": 125643
-    },
-    {
-      "cityName": "Barcelona",
+      "cityName": "Candasnos",
       "country": "Spain",
       "emoji": "🇪🇸",
-      "date": "2027-07-15T08:22:53.976Z",
+      "date": "2026-12-24T17:44:07.791Z",
+      "notes": "Test",
+      "position": {
+        "lat": "41.45918416789827",
+        "lng": "0.09357435843821982"
+      },
+      "id": "zDle-Z-cukI"
+    },
+    {
+      "cityName": "Zaragoza",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-24T17:47:38.318Z",
+      "notes": "dsd",
+      "position": {
+        "lat": "41.55790963284523",
+        "lng": "-0.9415226370901754"
+      },
+      "id": "VEbTVCZyIF0"
+    },
+    {
+      "cityName": "Castillon-Debats",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2026-12-24T18:22:35.271Z",
       "notes": "",
       "position": {
-        "lat": 40.46635901755316,
-        "lng": -3.7133789062500004
+        "lat": "43.7234471735466",
+        "lng": "0.2257144004205758"
       },
-      "id": 54643534
+      "id": "TiblpSi7gJs"
+    },
+    {
+      "cityName": "Saumur",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2026-12-24T18:24:45.804Z",
+      "notes": "",
+      "position": {
+        "lat": "47.26429382125936",
+        "lng": "-0.08306852092843543"
+      },
+      "id": "IdhYEyzUvKU"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
