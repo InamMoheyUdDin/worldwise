@@ -35,18 +35,6 @@
         "lng": 13.376933665713324
       },
       "id": "98443197"
-    },
-    {
-      "cityName": "Calamocha",
-      "country": "Spain",
-      "emoji": "🇪🇸",
-      "date": "2026-12-24T19:23:37.666Z",
-      "notes": "",
-      "position": {
-        "lat": "40.979902674798886",
-        "lng": "-1.1173038870901755"
-      },
-      "id": "Ila2r3LraXA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
